@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Everyone Is Cooked: a hopping game for iOS</title>
+<meta name="description" content="Everyone Is Cooked is a hopping game for iPhone. Pick an internet archetype, cross five worlds, find out what cooks you.">
+<meta property="og:title" content="Everyone Is Cooked">
+<meta property="og:description" content="Pick an internet archetype, cross five worlds, find out what cooks you.">
+<meta property="og:image" content="https://everyoneiscooked.github.io/img/og.jpg">
+<meta property="og:url" content="https://everyoneiscooked.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://everyoneiscooked.github.io/">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--ink:#160b1f;--cream:#fff6ec;--gold:#ffd21f;--hot:#ff2e88}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font:18px/1.55 ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+a{color:var(--gold)}
+.hero{position:relative;min-height:88vh;display:grid;align-content:end;background:#2f8a62 url(img/outside.jpg) center 60%/cover;border-bottom:10px solid var(--hot)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(22,11,31,.92),rgba(22,11,31,.05) 65%)}
+.hero>div{position:relative;z-index:1;width:min(1080px,100%);margin:0 auto;padding:32px 20px 40px}
+.logo{display:block;width:min(520px,92%);height:auto;image-rendering:pixelated}
+h1{font-size:clamp(28px,5vw,48px);line-height:1.12;margin:20px 0 8px;max-width:17em;text-wrap:balance}
+.soon{display:inline-block;margin-top:14px;padding:10px 16px;background:var(--gold);color:var(--ink);font-weight:800}
+main{width:min(1080px,100%);margin:0 auto;padding:56px 20px}
+h2{font-size:clamp(24px,3.4vw,34px);line-height:1.2;margin:0 0 20px}
+section+section{margin-top:64px}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:0;margin:0;list-style:none}
+.cast li{background:#2a1838;padding:16px 10px 12px;text-align:center;font-size:15px;line-height:1.35}
+.cast img{height:132px;width:100%;object-fit:contain;object-position:bottom}
+.cast li{text-wrap:balance}.cast b{display:block;margin-top:8px}
+.worlds{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.worlds figure{margin:0}
+.worlds img{width:100%;aspect-ratio:9/14;object-fit:cover;display:block}
+.worlds figcaption{padding:8px 0;font-weight:700;font-size:15px}
+@media(max-width:700px){.worlds{grid-template-columns:repeat(2,1fr)}.worlds figure:first-child{grid-column:1/-1}.worlds figure:first-child img{aspect-ratio:16/10}}
+footer{border-top:4px solid #3d2552;padding:28px 20px 48px;font-size:16px}
+footer>div{width:min(1040px,100%);margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px}
+</style>
+</head>
+<body>
+<header class="hero"><div>
+<img class="logo" src="img/logo.png" width="729" height="367" alt="Everyone Is Cooked">
+<h1>Pick a character. Cross the road. Find out what cooks you.</h1>
+<p>A hopping game for iPhone about the internet, one bad crossing at a time.</p>
+<span class="soon">Coming soon to iOS</span>
+</div></header>
+<main>
+<section><h2>Everyone's worst habit is their power</h2><ul class="cast"><li><img src="img/corpo-loser.png" alt="" loading="lazy"><b>Corpo Loser</b>Lives for the weekend</li><li><img src="img/mummy.png" alt="" loading="lazy"><b>Mummy</b>Booked till 3000 BC</li><li><img src="img/looksmaxxer.png" alt="" loading="lazy"><b>Looksmaxxer</b>Jawline first, plans later</li><li><img src="img/influencer.png" alt="" loading="lazy"><b>Influencer</b>Always live. Never present</li><li><img src="img/unc.png" alt="" loading="lazy"><b>UNC</b>Peaked in 1998</li><li><img src="img/npc.png" alt="" loading="lazy"><b>NPC</b>Same line since level 1</li><li><img src="img/crypto-bro.png" alt="" loading="lazy"><b>Crypto Bro</b>Down 98%. Still early</li><li><img src="img/doomscroller.png" alt="" loading="lazy"><b>Doomscroller</b>One more. Then sleep.</li><li><img src="img/manager-please.png" alt="" loading="lazy"><b>Manager Please</b>Kept the receipt</li><li><img src="img/cardiovascular.png" alt="" loading="lazy"><b>Cardiovascular</b>Resting heart rate: smug</li><li><img src="img/bandyta.png" alt="" loading="lazy"><b>Bandyta</b>Just borrowing everything</li><li><img src="img/sigma-coach.png" alt="" loading="lazy"><b>Sigma Coach</b>Course drops at 4 AM</li></ul></section>
+<section><h2>Five worlds between you and a high score</h2><div class="worlds"><figure><img src="img/w-outside.jpg" alt="The game world Go Outside" loading="lazy"><figcaption>Go Outside</figcaption></figure><figure><img src="img/w-monday.jpg" alt="The game world Monday" loading="lazy"><figcaption>Monday</figcaption></figure><figure><img src="img/w-legday.jpg" alt="The game world Leg Day" loading="lazy"><figcaption>Leg Day</figcaption></figure><figure><img src="img/w-feed.jpg" alt="The game world The Feed" loading="lazy"><figcaption>The Feed</figcaption></figure><figure><img src="img/w-cooked.jpg" alt="The game world Fully Cooked" loading="lazy"><figcaption>Fully Cooked</figcaption></figure></div></section>
+<section><h2>Follow the cooking</h2>
+<p>New clips every day on Instagram <a href="https://www.instagram.com/everyoneiscooked.game/">@everyoneiscooked.game</a>, TikTok <a href="https://www.tiktok.com/@everyoneiscooked">@everyoneiscooked</a> and YouTube <a href="https://www.youtube.com/@EveryoneIsCooked">@EveryoneIsCooked</a>.</p>
+</section>
+</main>
+<footer><div><a href="legal/privacy.html">Privacy Policy</a><a href="legal/terms.html">Terms of Service</a><a href="mailto:everyoneiscooked.game@gmail.com">everyoneiscooked.game@gmail.com</a></div></footer>
+</body>
+</html>
